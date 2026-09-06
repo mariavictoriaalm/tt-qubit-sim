@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "Simulador de Qubits (independientes y entrelazados)"      # Project title
+  title:        " Digital Qubit Simulator (not real quantum computing)"      # Project title
   author:       "Vic Al"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Simulacion pseudo-cuantica digital: dos qubits independientes y su version entrelazada, con colapso probabilistico via LFSR"      # One line description of what your project does
+  description:  "Digital simulation (not real quantum computing) of two independent qubits and an entangled pair, with LFSR-based probabilistic collapse."      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     100       # Clock frequency in Hz (or 0 if not applicable)
 
