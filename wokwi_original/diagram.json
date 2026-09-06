@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "author": "Vic Al",
+  "editor": "wokwi",
+ "parts": [
+    { "type": "wokwi-tt-chip", "id": "tt_chip", "top": 200, "left": 320, "attrs": {} },
+    { "type": "wokwi-dip-switch-8", "id": "sw_inputs", "top": 200, "left": 60, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn_reset", "top": 100, "left": 180, "attrs": { "color": "red", "label": "RST" } },
+    { "type": "wokwi-clock-generator", "id": "clk_gen", "top": 100, "left": 60, "attrs": { "frequency": "100" } },
+    { "type": "wokwi-led", "id": "led1", "top": 160, "left": 580, "attrs": { "color": "green", "label": "Q1 Solo" } },
+    { "type": "wokwi-led", "id": "led2", "top": 220, "left": 580, "attrs": { "color": "cyan", "label": "Q2 Solo" } },
+    { "type": "wokwi-led", "id": "led3", "top": 290, "left": 580, "attrs": { "color": "yellow", "label": "Entrelazado Q1" } },
+    { "type": "wokwi-led", "id": "led4", "top": 350, "left": 580, "attrs": { "color": "yellow", "label": "Entrelazado Q2" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 170, "left": 650, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 230, "left": 650, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 300, "left": 650, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r4", "top": 360, "left": 650, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "clk_gen:OUT", "tt_chip:clk", "black", [ "h:0", "v:0" ] ],
+    [ "btn_reset:2a", "tt_chip:rst_n", "red", [ "h:0", "v:0" ] ],
+    [ "sw_inputs:1b", "tt_chip:ui_in0", "green", [ "h:0", "v:0" ] ],
+    [ "sw_inputs:2b", "tt_chip:ui_in1", "cyan", [ "h:0", "v:0" ] ],
+    [ "sw_inputs:3b", "tt_chip:ui_in2", "orange", [ "h:0", "v:0" ] ],
+    [ "sw_inputs:4b", "tt_chip:ui_in3", "purple", [ "h:0", "v:0" ] ],
+    [ "tt_chip:uo_out0", "led1:A", "green", [ "h:0", "v:0" ] ],
+    [ "tt_chip:uo_out1", "led2:A", "cyan", [ "h:0", "v:0" ] ],
+    [ "tt_chip:uo_out2", "led3:A", "yellow", [ "h:0", "v:0" ] ],
+    [ "tt_chip:uo_out3", "led4:A", "yellow", [ "h:0", "v:0" ] ],
+    [ "led1:C", "r1:1", "black", [ "h:0", "v:0" ] ],
+    [ "led2:C", "r2:1", "black", [ "h:0", "v:0" ] ],
+    [ "led3:C", "r3:1", "black", [ "h:0", "v:0" ] ],
+    [ "led4:C", "r4:1", "black", [ "h:0", "v:0" ] ],
+    [ "r1:2", "tt_chip:GND", "black", [ "h:0", "v:0" ] ],
+    [ "r2:2", "tt_chip:GND", "black", [ "h:0", "v:0" ] ],
+    [ "r3:2", "tt_chip:GND", "black", [ "h:0", "v:0" ] ],
+    [ "r4:2", "tt_chip:GND", "black", [ "h:0", "v:0" ] ]
+  ],
+    
+  "dependencies": {}
+}
