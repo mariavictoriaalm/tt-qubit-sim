@@ -56,7 +56,7 @@ async def test_definite_state_is_deterministic(dut):
         await ClockCycles(dut.clk, 1)
         dut.ui_in.value = 0b0000
         await ClockCycles(dut.clk, 1)
-        assert dut.uo_out[0].value == 1, "Estado definido |1> no deberia colapsar nunca a 0"
+        assert dut.uo_out.value[0] == 1, "Estado definido |1> no deberia colapsar nunca a 0"
 
 
 @cocotb.test()
@@ -80,7 +80,7 @@ async def test_superposition_is_roughly_50_50(dut):
         await ClockCycles(dut.clk, 1)
         dut.ui_in.value = 0b0000
         await ClockCycles(dut.clk, 1)
-        ones += int(dut.uo_out[0].value)
+        ones += int(dut.uo_out.value[0])
 
     ratio = ones / n_trials
     dut._log.info(f"Fraccion de 1s tras Hadamard: {ratio:.2%} ({ones}/{n_trials})")
