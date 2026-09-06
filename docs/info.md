@@ -1,8 +1,12 @@
 
+## How it works
+
 tt-qubit-sim is a small digital "toy" simulation of qubit-like behaviour, built entirely from
 ordinary digital logic (registers, comparators and LFSRs) — it does not perform real quantum
 computation, it only imitates the classic textbook example of a qubit and entanglement using
 probabilistic digital logic.
+
+## How to test
 
 The design was prototyped in Wokwi using a DIP switch (inputs), a push-button (reset), a
 clock generator, and four LEDs (outputs).
