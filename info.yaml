@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        " Digital Qubit Simulator (not real quantum computing)"      # Project title
+  title:        " tt-2qubit-sim"      # Project title
   author:       "Vic Al"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Digital simulation (not real quantum computing) of two independent qubits and an entangled pair, with LFSR-based probabilistic collapse."      # One line description of what your project does
